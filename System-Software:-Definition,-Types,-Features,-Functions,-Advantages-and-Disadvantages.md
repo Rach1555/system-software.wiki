@@ -1,6 +1,6 @@
 Introduction
 
-[System Software](https://www.tpointtech.com/system-software)is an essential part of a computer system. It is a collection of programs that manages computer hardware and provides a platform for running application software. It controls the basic operations of a computer and helps different hardware components communicate with each other.
+[System Software](https://www.tpointtech.com/system-software) is an essential part of a computer system. It is a collection of programs that manages computer hardware and provides a platform for running application software. It controls the basic operations of a computer and helps different hardware components communicate with each other.
 
 System software works in the background and allows users to interact with computer hardware efficiently. It manages important resources such as the CPU, memory, storage devices, and input/output devices.
 
